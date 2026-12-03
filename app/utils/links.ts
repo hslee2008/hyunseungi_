@@ -1,23 +1,23 @@
 import type { NavigationMenuItem } from '@nuxt/ui'
 
 export const navLinks: NavigationMenuItem[] = [{
-  label: 'Home',
+  label: '홈',
   icon: 'i-lucide-home',
   to: '/'
 }, {
-  label: 'Projects',
+  label: '프로젝트',
   icon: 'i-lucide-folder',
   to: '/projects'
 }, {
-  label: 'Blog',
+  label: '자료 & 블로그',
   icon: 'i-lucide-file-text',
   to: '/blog'
 }, {
-  label: 'Speaking',
-  icon: 'i-lucide-mic',
-  to: '/speaking'
+  label: '대회',
+  icon: 'i-trophy',
+  to: '/contest'
 }, {
-  label: 'About',
+  label: '철학',
   icon: 'i-lucide-user',
   to: '/about'
 }]

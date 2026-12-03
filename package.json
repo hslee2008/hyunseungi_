@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "nuxt build",
+    "generate": "nuxt generate",
     "dev": "nuxt dev",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
@@ -31,6 +32,5 @@
     "eslint-plugin-better-tailwindcss": "^4.11.0",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.14"
-  },
-  "packageManager": "pnpm@12.23.0"
+  }
 }

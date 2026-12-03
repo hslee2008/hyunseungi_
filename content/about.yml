@@ -1,27 +1,19 @@
-title: About Me
-description: Learn more about my journey as a Boston-based UX/UI Designer & Front-End Developer, my design philosophy, and my passion for crafting intuitive digital experiences.
+title: 나의 철학
+description: 시스템에 대한 깊은 이해와 데이터 분석, 다양한 분야를 아우르는 통찰력을 바탕으로 일상의 문제를 창의적으로 해결하고자 합니다.
+
 content: |
-  Hi, I'm **Emma Thompson**, a UX/UI Designer and Front-End Developer based right here in Boston. For the past six years, I've been immersed in the world of digital product creation, focusing on building experiences that are not just functional, but genuinely intuitive and engaging for users.
+  저는 **세상을 구성하는 시스템을 깊이 이해하고, 그 원리와 데이터를 현실에 적용해 문제를 해결하는 일**에 관심이 있습니다.
 
-  My path started at **Boston University**, where I earned a degree in Interactive Design. It was there I discovered my dual passion for the visual language of design and the logical puzzle of code. Since then, I've honed my skills in both areas, believing that the best digital products are born from a deep understanding of both aesthetics and implementation.
+  어떤 현상을 마주했을 때 단순히 주어진 결과를 받아들이기보다, 그 현상이 발생하는 구조와 원인은 무엇인지, 시스템은 어떤 원리로 작동하는지 이해하고자 합니다. 그리고 그렇게 얻은 이해를 데이터와 연결하고, 실제 상황에 적용해 더 나은 해결 방안을 찾아가는 과정에 큰 흥미를 느낍니다.
 
-  ### My Design Philosophy
+  ### 이해에서 분석으로, 분석에서 해결로
 
-  My design philosophy is rooted in **empathy** and **problem-solving**. I believe great design starts with understanding the 'why' – the user's needs, motivations, and pain points. I use research, iterative prototyping (often with tools like Figma), and user testing to ensure the solutions I build are truly effective.
+  저에게 중요한 것은 단순히 데이터를 다루거나 기술을 사용하는 것이 아닙니다. 데이터가 만들어지는 과정과 그 안에 담긴 구조를 이해하고, 적절한 분석을 통해 의미 있는 통찰을 발견하는 것입니다. 특히 데이터 과학과 인공지능에 관심을 가지고 있지만, 관심의 범위를 특정 기술이나 학문에 한정하고 싶지는 않습니다. 수학, 통계, 컴퓨터 과학뿐 아니라 경제, 사회, 자연과학 등 어떤 분야든 분석하고 이해한 것을 현실에 적용할 수 있다면 탐구할 가치가 있다고 생각합니다. 결국 제가 추구하는 것은 특정 도구를 능숙하게 사용하는 사람이 아니라, **문제를 정확하게 이해하고 적절한 방법을 스스로 찾아낼 수 있는 사람**입니다.
 
-  I strive to create interfaces that feel effortless, where functionality and beauty work hand-in-hand. Whether I'm crafting pixel-perfect UIs or writing clean Vue.js/Nuxt.js code, my focus is always on creating value for the end-user.
+  ### 깊이와 넓이 사이에서
 
-  ### What Drives Me
+  하나의 분야를 깊이 파고들어 전문성을 갖추는 것은 중요합니다. 하지만 그것만으로는 충분하지 않다고 생각합니다. 창의적인 문제 해결은 때로 서로 멀리 떨어져 있는 분야의 개념을 연결하는 데서 시작됩니다. 한 분야에서 당연하게 여겨지는 원리가 다른 분야에서는 새로운 해결책이 될 수도 있고, 서로 다른 관점이 결합하면서 기존에는 보이지 않던 문제가 드러나기도 합니다. 그렇기에 특정 분야에 대한 깊이 있는 전문성을 갖추는 동시에, 다양한 분야에 대한 폭넓은 지식과 이해를 쌓고 싶습니다. 깊이와 넓이는 서로 대립하는 개념이 아니라, 더 나은 통찰과 창의성을 만들어 내기 위해 함께 필요한 역량이라고 생각합니다.
 
-  What keeps me excited about this work is the constant learning and the challenge of translating complex ideas into simple, elegant solutions. There's nothing more rewarding than seeing a design come to life and knowing it's making someone's digital interaction easier or more enjoyable.
+  ### 제가 지향하는 것
 
-  ### Beyond the Screen
-
-  When I'm not designing or coding, you might find me exploring Boston's latest coffee shops, hiking nearby trails, or occasionally contributing to open-source projects.
-
-  Thanks for stopping by. Feel free to browse my [projects](/projects) or [get in touch](/#contact) if you'd like to collaborate!
-images:
-  - src: https://images.unsplash.com/photo-1744877478622-a78c7a3336f6?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
-    alt: My coffee workspace
-  - src: https://images.unsplash.com/photo-1744429523595-2c06b8611242?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
-    alt: My trip to Tokyo
+  궁극적으로 제가 하고 싶은 일은 명확합니다. 세상의 다양한 시스템을 이해하고, 그 안에서 의미 있는 패턴과 원리를 발견하며, 이를 실제 데이터와 현실의 문제에 연결하는 것입니다. 그리고 서로 다른 분야의 지식과 관점을 자유롭게 결합해 기존의 방식으로는 해결하기 어려웠던 문제에 새로운 대안을 제시하고 싶습니다. **깊이 이해하고, 넓게 사고하며, 창의적으로 적용하는 사람.** 이것이 제가 공부하고 탐구하는 이유이자, 앞으로 지향하는 모습입니다.

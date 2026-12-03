@@ -54,7 +54,7 @@ const formatDate = (dateString: string) => {
           class="text-sm flex items-center gap-1"
         >
           <UIcon name="lucide:chevron-left" />
-          Blog
+          자료 & 블로그
         </ULink>
         <div class="flex flex-col gap-3 mt-8">
           <div class="flex text-xs text-muted items-center justify-center gap-2">
@@ -101,7 +101,7 @@ const formatDate = (dateString: string) => {
               size="sm"
               variant="link"
               color="neutral"
-              label="Copy link"
+              label="링크 복사하기"
               @click="copyToClipboard(articleLink, 'Article link copied to clipboard')"
             />
           </div>

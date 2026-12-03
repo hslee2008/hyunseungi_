@@ -1,0 +1,177 @@
+title: 수상 및 주요 활동
+description: 소프트웨어 개발, 인공지능, 과학 연구 및 사회공헌 분야에서의 주요 수상 실적과 장학금, 특허, 자격증, 국내 언론 및 출판 활동을 정리했습니다.
+
+events:
+  # 대회 및 공모전 수상
+  - category: 대회 수상
+    title: 대한민국 인재상
+    date: "2025"
+    location: 교육부
+    tags:
+      - 교육부장관상
+      - 25년
+
+  - category: 대회 수상
+    title: 성남 KAIST AI 경진대회 성남연구센터장상
+    date: "2025"
+    location: KAIST 성남연구센터
+
+  - category: 대회 수상
+    title: 스마틴앱챌린지 장려상
+    date: "2024"
+    location: SK플래닛
+
+  - category: 대회 수상
+    title: 전국 창업발명경진대회 우수상
+    date: "2024"
+    location: 수원시
+
+  - category: 대회 수상
+    title: 경기도교원단체총연합회장상 (우수 학업 성취)
+    date: "2024"
+    location: 경기도교원단체총연합회
+
+  - category: 대회 수상
+    title: 한국코드페어 해커톤 동상
+    date: "2023"
+    location: 한국정보과학회
+
+  - category: 대회 수상
+    title: 경기도교육감 표창장
+    date: "2023"
+    location: 경기도교육청
+
+  - category: 대회 수상
+    title: 신나는 SW·AI 교육수기공모전 최우수상
+    date: "2023"
+    location: 과학기술정보통신부
+    tags:
+      - 과기부 장관상
+
+  - category: 대회 수상
+    title: 청소년과학탐구반 융합탐구과제 최우수상
+    date: "2022"
+    location: 과학기술정보통신부
+    tags:
+      - 과기부 장관상
+
+  - category: 대회 수상
+    title: 과학 탐구 동아리 금상 (단체)
+    date: "2021"
+    location: 한국과학창의재단
+    tags:
+      - 한국과학창의재단 이사장상
+
+  - category: 대회 수상
+    title: 과학 탐구 동아리 은상 (개인)
+    date: "2021"
+    location: 한국과학창의재단
+    tags:
+      - 한국과학창의재단 이사장상
+
+  # 사회공헌 및 대외활동
+  - category: 사회공헌
+    title: 유니세프 한국위원회 감사장
+    date: "2025"
+    location: 유니세프 한국위원회
+    description: LinkAll을 통해 미얀마 지진 피해 아동 지원을 위해 200만 원을 기부한 공로를 인정받음
+
+  # 장학금
+  - category: 장학금
+    title: 제12기 한성 노벨 영·수재 장학생
+    date: "2025"
+    location: (주)한성손재한장학회
+    url: "https://www.sonjaehan.com/?module=Board&action=SiteBoard&sMode=VIEW_FORM&iBrdNo=21&iBrdContNo=339&sBrdContRe=0&sSearchField=&sSearchValue=&CurrentPage=1"
+    description: 미래 노벨상 수상 가능성이 있는 영재를 발굴하고 지원하는 전국 단위 장학생 선발
+    tags:
+      - 12기
+
+  # 특허 및 지식재산권
+  - category: 특허
+    title: 목표 학점 기반 기말고사 점수 산정 시스템 및 방법
+    date: "2025"
+    location: 특허법인 로율
+    description: 출원번호 10-2025-0119070
+    url: "https://www.lawyul.com/kor/main/main.html"
+    tags:
+      - 특허 출원
+
+  # 자격증 및 공인 인증
+  - category: 자격증
+    title: TEPS (Test of English Proficiency)
+    date: "2023"
+    location: 서울대학교
+    description: 489 / 600점
+    url: "https://www.teps.or.kr/"
+
+  # 국내 국내 언론
+  - category: 국내 언론
+    title: "판교고 2학년 이현승, '대한민국 인재상' 수상...정보격차 해소 노력"
+    date: "2026-01-06"
+    location: 머니투데이
+    url: "https://www.mt.co.kr/industry/2026/01/06/2026010617022587436"
+    tags:
+      - 대한민국 인재상
+
+  - category: 국내 언론
+    title: "[단독] 2025 대한민국 인재상 외대부 서울과 각 3명 '고교 최다'..."
+    date: "2026"
+    location: 베리타스알파
+    url: "https://www.veritas-a.com/news/articleView.html?idxno=592886"
+    tags:
+      - 대한민국 인재상
+
+  - category: 국내 언론
+    title: "코로나에 갈 곳 없지만…이 아이들이 화상채팅에 접속한 이유"
+    date: "2020"
+    location: 국민일보
+    url: "https://www.kmib.co.kr/article/view.asp?arcid=0015066564"
+
+
+  # 해외 국내 언론
+  - category: 해외 언론
+    title: "Eldera: The New Global Intergenerational Mentoring Program"
+    date: "2021"
+    location: Forbes
+    url: "https://www.forbes.com/sites/nextavenue/2021/01/05/eldera-the-new-global-intergenerational-mentoring-program/"
+
+  - category: 해외 언론
+    title: "Eldera: The New Global Intergenerational Mentoring Program"
+    date: "2021"
+    location: Next Avenue
+    url: "https://www.nextavenue.org/the-new-global-intergenerational-mentoring-program/"
+
+  - category: 해외 언론
+    title: "How technology can help seniors beat loneliness and isolation"
+    date: "2021-12-03"
+    location: The Washington Post
+    url: "https://www.washingtonpost.com/lifestyle/2021/12/03/seniors-loneliness-solutions-technology-virtual-reality/"
+
+  - category: 해외 언론
+    title: "使用演算法配對老少 建立聯繫平台"
+    date: "2021-12-12"
+    location: Sing Tao
+    url: "https://www.singtaousa.com/2021-12-12/%E4%BD%BF%E7%94%A8%E6%BC%94%E7%AE%97%E6%B3%95%E9%85%8D%E5%B0%8D%E8%80%81%E5%B0%91-%E5%BB%BA%E7%AB%8B%E8%81%AF%E7%B9%AB%E5%B9%B3%E5%8F%B0/3812809"
+  
+  # 영상 인터뷰 및 출연
+  - category: 영상 인터뷰
+    title: "2025 대한민국 고등학생 AI·SW 개발 공모전 수상팀 인터뷰"
+    date: "2025"
+    location: YouTube
+    url: "https://www.youtube.com/watch?v=UZRe1Wkmm6s"
+
+  # 잡지 및 출판
+  - category: 잡지 게재
+    title: 위즈키즈 2026년 3월호
+    date: "2026-03"
+    location: 교원에듀
+    description: 잡지 인터뷰 및 소개
+    url: "https://m.yes24.com/goods/detail/179603493"
+
+  # 도서 추천사
+  - category: 도서 추천사
+    title: 해달리와 함께하는 신나는 AI 여행
+    date: "2026-03"
+    location: 제이펍 (JPUB)
+    description: 도서 추천사 참여
+    url: "https://product.kyobobook.co.kr/detail/S000219544257"

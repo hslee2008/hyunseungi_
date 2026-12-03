@@ -1,120 +1,100 @@
+
 seo:
-  title: "Emma Thompson - UX/UI Designer"
-  description: "Welcome to my portfolio! I'm Emma Thompson, a UX/UI designer and front-end developer based in Boston. I specialize in creating user-centered digital experiences that are both beautiful and functional."
-title: "Hey, I'm Emma Thompson UX/UI Designer"
-description: "I craft intuitive digital experiences where design meets functionality. Based in Boston, bringing ideas to life through code and creativity."
+  title: "이현승 | 소프트웨어 개발자 · 데이터 과학"
+  description: "시스템을 깊이 이해하고, 데이터를 분석하며, 다양한 분야의 지식을 연결해 현실의 문제를 창의적으로 해결합니다."
+
+title: "깊이 이해하고, 넓게 사고하며, 창의적으로 적용합니다."
+description: "세상을 구성하는 시스템을 탐구하고, 데이터와 다양한 분야의 지식을 연결해 새로운 문제 해결 방안을 찾아갑니다."
+
 hero:
-  links:
-    - label: "Use this template"
-      to: https://github.com/nuxt-ui-templates/portfolio
-      color: "neutral"
   images:
-    - src: /hero/random-1.avif
-      alt: Random Image 1
-    - src: /hero/random-2.avif
-      alt: Random Image 2
-    - src: /hero/random-3.avif
-      alt: Random Image 3
-    - src: /hero/random-4.avif
-      alt: Random Image 4
-    - src: /hero/random-5.avif
-      alt: Random Image 5
-    - src: /hero/random-6.avif
-      alt: Random Image 6
-    - src: /hero/random-7.avif
-      alt: Random Image 7
-    - src: /hero/random-8.avif
-      alt: Random Image 8
-    - src: /hero/random-9.avif
-      alt: Random Image 9
+    - src: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9T9sXTOdNWSQIMTGdZnMsEyQzM1OCDVWVhXkmFqCH9A&s=10
+      alt: 대한민국 인재상
+    - src: https://github.com/hslee2008/hslee2008/blob/main/KakaoTalk_20261202_154228742.jpg?raw=true
+      alt: 대한민국 인재상 그룹 사진
+
 about:
-  title: "About Me"
+  title: "나의 관심사"
   description: |
-    As a UX/UI designer and front-end developer with 6 years of experience, I leverage my Boston University Interactive Design degree to craft user-centered digital experiences.
-    My approach blends creative strategy with technical expertise, transforming concepts into functional, purposeful digital products that seamlessly integrate design and technology.
+    저는 어떤 시스템이든 그 내부 구조와 작동 원리를 깊이 이해하고, 이를 데이터와 연결해 현실의 문제를 해결하는 과정에 관심이 있습니다.
+
+    단순히 주어진 기술이나 방법을 사용하는 것보다, 현상의 원인을 파악하고 시스템이 작동하는 방식을 이해한 뒤 실제 상황에 적용하는 것을 중요하게 생각합니다.
+
+    데이터 과학과 인공지능을 주요 관심 분야로 삼고 있지만, 탐구의 범위를 특정 분야에 한정하고 싶지는 않습니다. 수학, 통계, 컴퓨터 과학은 물론 경제, 사회, 자연과학 등 분석과 적용을 통해 새로운 통찰을 얻을 수 있는 분야라면 무엇이든 탐구할 가치가 있다고 생각합니다.
+
+    궁극적으로는 다양한 분야의 지식과 관점을 연결해 기존의 방식으로는 발견하기 어려웠던 해결책을 제시하고 싶습니다.
+
 experience:
-  title: Work Experience
+  title: "주요 활동"
   items:
-    - position: "Brand Designer at"
-      date: "2023 - Present"
+    - position: "공동 창업자 및 CTO"
+      date: "2024.01 - 2025.04"
       company:
-        name: Nuxt
-        logo: "i-simple-icons-nuxtdotjs"
-        url: "https://nuxt.com"
-        color: "#00DC82"
-    - position: "Assets Designer at"
-      date: "2022 - 2023"
-      company:
-        name: Raycast
-        logo: "i-simple-icons-raycast"
-        url: "https://raycast.com"
-        color: "#FF6363"
-    - position: "Senior UX/UI Designer at"
-      date: "2020 - 2021"
-      company:
-        name: Linear
-        logo: "i-simple-icons-linear"
-        url: "https://linear.app"
-        color: "#5E6AD2"
-testimonials:
-  - quote: "Emma's approach to UX design completely transformed our product. She has a rare ability to balance beautiful aesthetics with functional simplicity. The redesign not only looked better, but it reduced our customer support tickets by 40% and increased conversion rates across all key metrics."
-    author:
-      name: 'Sarah Chen'
-      description: 'Product Director at Bloom Finance'
-      avatar:
-        src: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
-        srcset: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
-  - quote: "Working with Emma was the best decision we made for our startup. She didn't just deliver designs—she challenged our assumptions, conducted thorough user research, and created an experience that truly resonated with our audience. Her technical knowledge of front-end development meant the handoff to our engineering team was seamless."
-    author:
-      name: 'Michael Rodriguez'
-      description: 'Co-founder of Wavelength Music'
-      avatar:
-        src: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
-        srcset: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
-  - quote: "Emma stands out in her ability to translate complex sustainability data into intuitive interfaces. Her work on EcoTrack wasn't just visually stunning—it fundamentally changed how our users interact with environmental information. She approaches each problem with both creativity and analytical rigor, which is exactly what we needed."
-    author:
-      name: 'Dr. Aisha Johnson'
-      description: 'Chief Innovation Officer at GreenTech Solutions'
-      avatar:
-        src: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=40&h=40&q=80'
-        srcset: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=80&h=80&q=80 2x'
+        name: LinkAll
+        logo: "i-lucide-globe"
+        url: "https://github.com/thinkforall-linkall"
+        color: "#2563EB"
+
 blog:
-  title: "Latest Articles"
-  description: "Some of my recent thoughts"
+  title: "생각과 탐구"
+  description: "기술, 데이터, 수학, 그리고 문제 해결에 관한 기록"
+
 faq:
-  title: Frequently Asked Questions
-  description: Answers to common questions about my process and services.
+  title: "생각과 관심사"
+  description: "제가 중요하게 생각하는 가치와 탐구 방향을 소개합니다."
   categories:
-    - title: Services & Process
+    - title: 관심 분야
       questions:
-        - label: What services do you offer?
+        - label: 어떤 분야에 가장 관심이 있나요?
           content: |
-            I specialize in UX/UI design and front-end development. This includes user research, wireframing, interactive prototyping, creating intuitive user interfaces, building responsive websites and web applications (especially with Vue.js/Nuxt.js), and developing design systems. My goal is to create seamless digital experiences from concept to deployment.
-        - label: What is your design process like?
+            데이터 과학과 인공지능에 특히 관심이 있습니다. 데이터를 분석하고 그 안에 숨겨진 패턴과 구조를 발견하는 과정, 그리고 이를 실제 문제에 적용하는 과정에 흥미를 느낍니다.
+
+            다만 특정 분야만을 탐구의 대상으로 삼지는 않습니다. 수학, 통계, 컴퓨터 과학뿐 아니라 경제, 사회, 자연과학 등 분석과 적용이 가능한 다양한 분야를 폭넓게 탐구하고 싶습니다.
+
+        - label: 어떤 문제를 해결하고 싶나요?
           content: |
-            My process is collaborative and iterative, typically involving stages like Discovery & Research, Ideation & Prototyping, User Testing, Visual Design, and close collaboration with development teams during implementation. I tailor the process based on project needs, always focusing on user-centered solutions.
-        - label: Do you work with startups?
+            일상생활에서 마주하는 다양한 문제에 관심이 있습니다.
+
+            문제를 단순히 현상으로 바라보는 것이 아니라, 그 이면에 있는 시스템과 구조를 이해하고 싶습니다. 이후 데이터를 활용해 문제를 분석하고, 기존의 접근 방식과 다른 창의적인 해결 방안을 찾아 실제로 적용하는 것이 제가 추구하는 방향입니다.
+
+        - label: 왜 데이터 과학과 인공지능에 관심이 있나요?
           content: |
-            Absolutely! I enjoy working with startups to help shape their product vision and create user-friendly interfaces from the ground up. I can adapt my process to fit the fast-paced startup environment.
-    - title: Pricing & Timelines
+            데이터 과학과 인공지능은 복잡한 현상을 분석하고, 그 안에서 사람이 쉽게 발견하기 어려운 패턴과 관계를 찾아내는 강력한 도구라고 생각합니다.
+
+            특히 수학적 원리와 실제 데이터, 컴퓨터 기술이 결합해 현실의 문제를 해결하는 과정에 큰 매력을 느낍니다.
+
+    - title: 사고방식과 철학
       questions:
-        - label: How much does a project typically cost?
+        - label: 전문성과 다양한 분야에 대한 지식 중 무엇이 더 중요하다고 생각하나요?
           content: |
-            Project costs vary based on scope, complexity, features, and timeline. For comprehensive UX/UI design and front-end development projects, my engagements typically start around $5,000, with average projects ranging between $8,000 and $25,000. For consulting or specific design tasks, my day rate is $700.
-        - label: What are your payment terms?
+            저는 두 가지 모두 중요하다고 생각합니다.
+
+            하나의 분야를 깊이 이해하는 전문성은 복잡한 문제를 정확하게 분석하기 위한 기반이 됩니다. 동시에 다양한 분야에 대한 폭넓은 지식은 서로 다른 개념과 원리를 연결하고, 새로운 관점에서 문제를 바라볼 수 있게 합니다.
+
+            창의적인 문제 해결을 위해서는 깊이와 넓이가 함께 필요합니다. 특정 분야에 대한 전문성을 갖추면서도 다른 분야의 지식과 관점을 끊임없이 받아들이고 싶습니다.
+
+        - label: 문제를 해결할 때 가장 중요하게 생각하는 것은 무엇인가요?
           content: |
-            I generally require a 40% deposit to schedule the project and begin work, with the remaining 60% due upon successful project completion and delivery. I accept payments via bank transfer and Stripe.
-        - label: How long does a typical project take?
+            문제의 본질을 이해하는 것입니다.
+
+            해결책을 먼저 정해 놓기보다, 문제가 발생한 원인과 이를 둘러싼 시스템을 먼저 파악하려고 합니다. 그다음 적절한 데이터를 수집하고 분석해 문제를 구체화한 뒤, 다양한 접근 방식을 비교하며 가장 적절한 해결책을 찾아가는 것을 중요하게 생각합니다.
+
+        - label: 개발을 어떤 관점에서 바라보나요?
           content: |
-            Timelines depend heavily on the project's scope and complexity. Smaller projects might take 3-4 weeks, while larger, more involved projects can range from 2 to 4 months. I always provide a detailed timeline estimate after the initial discovery phase.
-        - label: Do you offer retainers or ongoing support?
-          content: |
-            Yes, for clients needing ongoing design support, feature development, or maintenance, I offer monthly retainer options tailored to specific needs. Let's discuss if this is something you're interested in.
-    - title: About Me
+            개발은 아이디어와 원리를 실제로 작동하는 시스템으로 구현하는 과정이라고 생각합니다.
+
+            코드를 작성하는 것 자체보다 어떤 문제를 해결하기 위해 무엇을 만들어야 하는지 고민하는 과정에 더 큰 의미를 둡니다. 기술은 목적이 아니라 문제 해결을 위한 수단이며, 좋은 결과물은 문제에 대한 깊은 이해에서 출발한다고 생각합니다.
+
+    - title: 앞으로의 방향
       questions:
-        - label: What do you enjoy most about your work?
+        - label: 앞으로 어떤 사람이 되고 싶나요?
           content: |
-            I love the challenge of solving complex problems through design and technology. It's incredibly rewarding to see people interact with something I've created and find it genuinely useful and easy to navigate. Bridging the gap between user needs and technical possibilities is what truly excites me.
-        - label: What are your hobbies outside of work?
+            특정 기술이나 분야에만 국한되지 않고, 새로운 분야와 문제를 마주했을 때 스스로 이해하고 분석하며 해결책을 찾아낼 수 있는 사람이 되고 싶습니다.
+
+            한 분야에서는 깊이 있는 전문성을 갖추고, 동시에 다양한 분야의 지식을 연결할 수 있는 폭넓은 시야를 기르고자 합니다.
+
+        - label: 궁극적으로 이루고 싶은 목표는 무엇인가요?
           content: |
-            When I'm not designing or coding, I enjoy exploring Boston's neighborhoods, trying out new coffee shops, and hiking in the nearby reservations. I'm also passionate about photography and occasionally contribute to open-source projects.
+            전문성과 통찰력을 바탕으로 일상생활의 문제를 해결하는 기술을 만드는 것입니다.
+
+            세상의 다양한 시스템을 이해하고, 데이터에서 의미 있는 원리를 발견하며, 서로 다른 분야의 지식을 결합해 기존에는 생각하지 못했던 해결 방안을 제시하고 싶습니다.
